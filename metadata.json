@@ -1,0 +1,6 @@
+{
+  "name": "Lumina 4K",
+  "description": "معرض تفاعلي استثنائي لعرض الصور ومقاطع الفيديو بأعلى جودة 4K و 8K مع تصفية الفئات والفرز حسب التاريخ والتنزيل وتعيين الخلفيات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
